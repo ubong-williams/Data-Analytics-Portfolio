@@ -1,18 +1,35 @@
 
 // MOBILE NAVIGATION
 
+
 const menuButton = document.querySelector(".menu-toggle");
-const navigation = document.querySelector("nav");
+const navigation = document.querySelector("#main-nav");
 
 if (menuButton && navigation) {
     menuButton.addEventListener("click", function () {
-        navigation.classList.toggle("active");
+        const isOpen = navigation.classList.toggle("active");
+
+        menuButton.setAttribute("aria-expanded", isOpen);
+        menuButton.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
     });
 
     navigation.querySelectorAll("a").forEach(function (link) {
         link.addEventListener("click", function () {
             navigation.classList.remove("active");
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.setAttribute("aria-label", "Open navigation menu");
         });
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            navigation.classList.remove("active");
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.setAttribute("aria-label", "Open navigation menu");
+        }
     });
 }
 
@@ -29,3 +46,4 @@ if (footerYear) {
 // WEBSITE LOAD MESSAGE
 
 console.log("Welcome to my Data Analytics Portfolio!");
+
