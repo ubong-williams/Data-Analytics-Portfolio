@@ -149,8 +149,9 @@ nav a:hover {
 }
 
 .btn:hover {
-    background: white;
-    transform: translateY(-3px);
+    background: #c5a354;
+    color: #080808;
+    transform: translateY(-2px);
 }
 
 .social-links .btn {
@@ -274,7 +275,8 @@ footer {
 }
 
 #about .download-btn:hover {
-    background: white;
+    background: #c5a354;
+    color: #080808;
     transform: translateY(-2px);
 }
 
