@@ -373,6 +373,7 @@ nav.active {
 }
 
     nav a {
+    color: var(--grey);
     margin: 0;
     padding: 3px 0;
     text-align: center;
