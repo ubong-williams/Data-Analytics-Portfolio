@@ -339,24 +339,29 @@ footer {
         display: block;
     }
 
-    /* Mobile dropdown navigation */
-    nav {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background: #080808;
-        border-top: 1px solid #292929;
-        padding: 15px 7% 20px;
-        box-sizing: border-box;
-    }
+    
+/* Compact dropdown beside hamburger */
+nav {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 7%;
+    left: auto;
+    width: 165px;
+    background: rgba(8, 8, 8, 0.94);
+    border: 1px solid #292929;
+    border-radius: 8px;
+    padding: 18px;
+    box-sizing: border-box;
+    z-index: 110;
+}
 
-    nav.active {
-        display: flex;
-        flex-direction: column;
-        gap: 18px;
-    }
+nav.active {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
 
     nav a {
         margin: 0;
