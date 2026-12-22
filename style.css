@@ -248,33 +248,6 @@ footer {
     border-top: 1px solid #292929;
 }
 
-/* MOBILE RESPONSIVENESS */
-
-@media (max-width: 700px) {
-
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    nav a {
-        margin: 0 7px;
-        font-size: 12px;
-    }
-
-    .hero {
-        padding: 90px 7%;
-    }
-
-    section:not(.hero) {
-        padding: 65px 7%;
-    }
-
-    h2 {
-        font-size: 29px;
-    }
-}
-
 /* DOWNLOAD CV BUTTON */
 
 #about .cv-download {
@@ -346,19 +319,49 @@ footer {
     display: block;
 }
 
-
-
-/* Mobile Layout */
+/* MOBILE LAYOUT */
 @media (max-width: 700px) {
 
     header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 7%;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    /* Show hamburger button */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Mobile dropdown navigation */
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #080808;
+        border-top: 1px solid #292929;
+        padding: 15px 7% 20px;
+        box-sizing: border-box;
+    }
+
+    nav.active {
+        display: flex;
         flex-direction: column;
-        gap: 15px;
+        gap: 18px;
     }
 
     nav a {
-        margin: 0 7px;
-        font-size: 12px;
+        margin: 0;
+        font-size: 14px;
+        padding: 5px 0;
     }
 
     .hero {
@@ -379,7 +382,7 @@ footer {
         gap: 20px;
     }
 
-    /* Place portrait before introduction */
+    /* Portrait before introduction */
     .hero-image {
         order: -1;
         width: 160px !important;
@@ -402,5 +405,4 @@ footer {
         text-align: center;
     }
 }
-
 
