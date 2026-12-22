@@ -153,6 +153,12 @@ nav a:hover {
     transform: translateY(-3px);
 }
 
+.social-links .btn {
+    color: #080808 !important;
+    font-size: 14px;
+    text-align: center;
+}
+
 /* GENERAL SECTIONS */
 
 section:not(.hero) {
@@ -341,17 +347,19 @@ footer {
 
     
 /* Compact dropdown beside hamburger */
+
+/* Slim, transparent mobile navigation */
 nav {
     display: none;
     position: absolute;
     top: calc(100% + 8px);
     right: 7%;
     left: auto;
-    width: 165px;
-    background: rgba(8, 8, 8, 0.94);
-    border: 1px solid #292929;
-    border-radius: 8px;
-    padding: 18px;
+    width: max-content;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 6px 10px;
     box-sizing: border-box;
     z-index: 110;
 }
@@ -359,15 +367,17 @@ nav {
 nav.active {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
 }
 
-
     nav a {
-        margin: 0;
-        font-size: 14px;
-        padding: 5px 0;
-    }
+    margin: 0;
+    padding: 3px 0;
+    text-align: center;
+    white-space: nowrap;
+}
 
     .hero {
         padding: 45px 7% 35px;
