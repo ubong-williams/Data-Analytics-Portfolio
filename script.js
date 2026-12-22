@@ -24,18 +24,21 @@ if (menuButton && navigation) {
         });
     });
 
-    document.addEventListener("keydown", function (event) {
-        if (event.key === "Escape") {
-            navigation.classList.remove("active");
-            menuButton.setAttribute("aria-expanded", "false");
-            menuButton.setAttribute("aria-label", "Open navigation menu");
-        }
-    // Close mobile menu when the page is scrolled
-            window.addEventListener("scroll", function () {
-            navigation.classList.remove("active");
-            menuButton.setAttribute("aria-expanded", "false");
-            menuButton.setAttribute("aria-label", "Open navigation menu");
-        }, { passive: true });
+    
+document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+        navigation.classList.remove("active");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Open navigation menu");
+    }
+});
+
+// Close mobile menu when the page is scrolled
+window.addEventListener("scroll", function () {
+    navigation.classList.remove("active");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open navigation menu");
+}, { passive: true });
 }
 
 // DYNAMIC COPYRIGHT YEAR
