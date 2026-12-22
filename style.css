@@ -346,7 +346,7 @@ footer {
     }
 
     section:not(.hero) {
-        padding: 65px 7%;
+    padding: 40px 7% 55px;
     }
 
     h2 {
