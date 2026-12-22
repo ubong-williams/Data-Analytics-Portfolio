@@ -30,7 +30,12 @@ if (menuButton && navigation) {
             menuButton.setAttribute("aria-expanded", "false");
             menuButton.setAttribute("aria-label", "Open navigation menu");
         }
-    });
+    // Close mobile menu when the page is scrolled
+            window.addEventListener("scroll", function () {
+            navigation.classList.remove("active");
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.setAttribute("aria-label", "Open navigation menu");
+        }, { passive: true });
 }
 
 // DYNAMIC COPYRIGHT YEAR
