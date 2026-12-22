@@ -328,6 +328,7 @@ footer {
 }
 
 
+
 /* Mobile Layout */
 @media (max-width: 700px) {
 
@@ -342,11 +343,11 @@ footer {
     }
 
     .hero {
-        padding: 90px 7%;
+        padding: 45px 7% 35px;
     }
 
     section:not(.hero) {
-    padding: 40px 7% 55px;
+        padding: 40px 7% 55px;
     }
 
     h2 {
@@ -355,25 +356,32 @@ footer {
 
     .hero-content {
         flex-direction: column;
-        align-items: flex-start;
-        gap: 25px;
+        align-items: center;
+        gap: 20px;
     }
 
+    /* Place portrait before introduction */
+    .hero-image {
+        order: -1;
+        width: 160px !important;
+        max-width: 160px !important;
+        flex: 0 0 160px !important;
+        margin: 0 auto;
+    }
 
-.hero-image {
-    width: 160px !important;
-    max-width: 160px !important;
-    flex: 0 0 160px !important;
-    margin: 0 auto;
-}
+    .hero-image img {
+        width: 160px !important;
+        max-width: 160px !important;
+        height: 220px !important;
+        object-fit: cover;
+        display: block;
+        border-radius: 10px;
+    }
 
-.hero-image img {
-    width: 160px !important;
-    max-width: 160px !important;
-    height: 220px !important;
-    object-fit: cover;
-    display: block;
-    border-radius: 10px;
+    .hero-text {
+        order: 1;
+        text-align: center;
+    }
 }
 
 
