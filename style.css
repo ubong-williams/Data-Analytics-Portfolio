@@ -181,22 +181,34 @@ h2 {
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 18px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
 }
 
 .skill {
     background: var(--card);
-    padding: 25px;
-    text-align: center;
+    padding: 28px 24px;
+    text-align: left;
     border: 1px solid #292929;
-    border-radius: 6px;
+    border-radius: 8px;
     transition: 0.3s;
+}
+
+.skill h3 {
+    color: var(--gold);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.skill p {
+    color: var(--grey);
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
 }
 
 .skill:hover {
     border-color: var(--gold);
-    color: var(--gold);
     transform: translateY(-5px);
 }
 
@@ -258,13 +270,13 @@ footer {
 
 /* DOWNLOAD CV BUTTON */
 
-#about .cv-download {
+#learn-more .cv-download {
     margin-top: 25px;
     margin-bottom: 0;
     text-align: left;
 }
 
-#about .download-btn {
+#learn-more .download-btn {
     display: inline-block;
     padding: 13px 25px;
     background: var(--gold);
@@ -275,7 +287,7 @@ footer {
     transition: 0.3s ease;
 }
 
-#about .download-btn:hover {
+#learn-more .download-btn:hover {
     background: #c5a354;
     color: #080808;
     transform: translateY(-2px);
