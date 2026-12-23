@@ -12,176 +12,178 @@
 
     <link rel="stylesheet" href="style.css">
 
-    <style>
-        .case-study {
-            max-width: 1150px;
-            margin: auto;
-            padding: 65px 8%;
-        }
+    
+<style>
+    .case-study {
+        max-width: 1150px;
+        margin: auto;
+        padding: 65px 8%;
+    }
 
-        .case-study h1 {
-            color: #D4AF62;
-            font-size: clamp(32px, 5vw, 48px);
-            margin-bottom: 15px;
-        }
+    .case-study h1 {
+        color: #D4AF62;
+        font-size: clamp(32px, 5vw, 48px);
+        margin-bottom: 15px;
+    }
 
-        .case-study h2 {
-            color: #D4AF62;
-            font-size: 25px;
-            margin: 32px 0 12px;
-            padding-bottom: 7px;
-            border-bottom: 1px solid #353535;
-        }
+    .case-study h2 {
+        color: #D4AF62;
+        font-size: 25px;
+        margin: 32px 0 12px;
+        padding-bottom: 7px;
+        border-bottom: 1px solid #353535;
+    }
 
-        .case-study h3 {
-            color: #ffffff;
-            font-size: 18px;
-            margin: 18px 0 8px;
-        }
+    .case-study h3 {
+        color: #ffffff;
+        font-size: 18px;
+        margin: 18px 0 8px;
+    }
 
-        .case-study p,
-        .case-study li {
-            color: #c5c5c5;
-            font-size: 15px;
-            line-height: 1.85;
-        }
+    .case-study p,
+    .case-study li {
+        color: #c5c5c5;
+        font-size: 15px;
+        line-height: 1.85;
+    }
 
-        .case-study ul {
-            padding-left: 22px;
-        }
+    .case-study ul {
+        padding-left: 22px;
+    }
 
-        .case-study li {
-            margin-bottom: 10px;
-        }
+    .case-study li {
+        margin-bottom: 10px;
+    }
 
-        .eyebrow {
-            color: #D4AF62 !important;
-            font-size: 13px !important;
-            letter-spacing: 2px;
-            font-weight: bold;
-        }
+    .eyebrow {
+        color: #D4AF62 !important;
+        font-size: 13px !important;
+        letter-spacing: 2px;
+        font-weight: bold;
+    }
 
-        .intro {
-            font-size: 17px !important;
-            max-width: 900px;
-        }
+    .intro {
+        font-size: 17px !important;
+        max-width: 900px;
+    }
 
-        .project-tools {
-            color: #a5a5a5 !important;
-            font-weight: bold;
-            letter-spacing: 1px;
-        }
+    .project-tools {
+        color: #a5a5a5 !important;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
 
-        .dashboard-gallery {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 35px;
-            margin-top: 28px;
-        }
+    .dashboard-gallery {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 35px;
+        margin-top: 28px;
+    }
 
-        .dashboard-gallery img {
-            width: 100%;
-            height: auto;
-            display: block;
-            border: 1px solid #D4AF62;
-            border-radius: 8px;
-        }
+    .dashboard-gallery img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border: 1px solid #D4AF62;
+        border-radius: 8px;
+    }
 
-        .dashboard-gallery p {
-            color: #D4AF62;
-            font-weight: bold;
-            margin-top: 10px;
-        }
+    .dashboard-gallery p {
+        color: #D4AF62;
+        font-weight: bold;
+        margin-top: 10px;
+    }
 
-        .table-wrap {
-            width: 100%;
-            overflow-x: auto;
-            margin: 22px 0 30px;
-            border: 1px solid #333;
-            border-radius: 7px;
-        }
+    .table-wrap {
+        width: 100%;
+        overflow-x: auto;
+        margin: 22px 0 30px;
+        border: 1px solid #333;
+        border-radius: 7px;
+    }
 
-        .case-study table {
-            width: 100%;
-            min-width: 580px;
-            border-collapse: collapse;
-            background: #141414;
-        }
+    .case-study table {
+        width: 100%;
+        min-width: 580px;
+        border-collapse: collapse;
+        background: #141414;
+    }
 
-        .case-study th {
-            background: #24211a;
-            color: #D4AF62;
-            text-align: left;
-            font-size: 13px;
-            padding: 15px;
-        }
+    .case-study th {
+        background: #24211a;
+        color: #D4AF62;
+        text-align: left;
+        font-size: 13px;
+        padding: 15px;
+    }
 
-        .case-study td {
-            color: #d0d0d0;
-            font-size: 13px;
-            padding: 14px 15px;
-            border-top: 1px solid #333;
-        }
+    .case-study td {
+        color: #d0d0d0;
+        font-size: 13px;
+        padding: 14px 15px;
+        border-top: 1px solid #333;
+    }
 
-        .case-study tr:hover td {
-            background: #1c1c1c;
-        }
+    .case-study tr:hover td {
+        background: #1c1c1c;
+    }
 
-        .insight-card {
-            background: #141414;
-            border-left: 3px solid #D4AF62;
-            padding: 12px 18px;
-            margin: 10px 0;
-            border-radius: 4px;
-        }
+    .insight-card {
+        background: #141414;
+        border-left: 3px solid #D4AF62;
+        padding: 12px 18px;
+        margin: 10px 0;
+        border-radius: 4px;
+    }
 
-        .insight-card h3 {
-            color: #ffffff;
-            font-size: 17px;
-            margin: 0 0 6px;
-        }
+    .insight-card h3 {
+        color: #ffffff;
+        font-size: 17px;
+        margin: 0 0 6px;
+    }
 
-        .recommendation {
-            margin: 10px 0 14px;
-            padding: 12px 18px;
-            background: #141414;
-            border: 1px solid #292929;
-            border-radius: 6px;
-        }
+    .recommendation {
+        margin: 10px 0 14px;
+        padding: 12px 18px;
+        background: #141414;
+        border: 1px solid #292929;
+        border-radius: 6px;
+    }
 
-        .recommendation h3 {
-            color: #ffffff;
-            font-size: 17px;
-            margin: 0 0 6px;
-        }
+    .recommendation h3 {
+        color: #ffffff;
+        font-size: 17px;
+        margin: 0 0 6px;
+    }
 
-        .back-button {
-            margin-top: 20px;
-        }
+    .back-button {
+        margin-top: 20px;
+    }
 
-        @media (max-width: 700px) {
+    @media (max-width: 700px) {
         .case-study {
             padding: 35px 7%;
         }
-    
+
         .case-study h2 {
             font-size: 22px;
             margin-top: 28px;
             margin-bottom: 10px;
         }
-    
+
         .case-study h3 {
             font-size: 17px;
             margin: 16px 0 7px;
         }
-    
+
         .case-study p,
         .case-study li {
             font-size: 14px;
             line-height: 1.7;
         }
     }
-    </style>
+</style>
+
     
 </head>
 
