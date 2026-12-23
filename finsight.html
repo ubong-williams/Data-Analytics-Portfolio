@@ -4,49 +4,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>FinSight | Financial Analytics Case Study</title>
-    <meta name="description" content="A Power BI financial analytics project examining revenue growth, profitability and rising expenses across 2024 and 2025.">
+
+    <meta name="description"
+          content="A Power BI financial analytics case study investigating revenue growth, declining profit margins and rising operating costs across 2024 and 2025.">
+
     <link rel="stylesheet" href="style.css">
 
     <style>
         .case-study {
-            max-width: 1100px;
+            max-width: 1150px;
             margin: auto;
             padding: 65px 8%;
         }
 
-        .case-study h1,
-        .case-study h2 {
-            color: #D4AF62;
-        }
-
         .case-study h1 {
+            color: #D4AF62;
             font-size: clamp(32px, 5vw, 48px);
             margin-bottom: 15px;
         }
 
         .case-study h2 {
+            color: #D4AF62;
             font-size: 25px;
-            margin: 45px 0 15px;
+            margin: 55px 0 18px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #353535;
+        }
+
+        .case-study h3 {
+            color: #ffffff;
+            font-size: 19px;
+            margin: 28px 0 12px;
         }
 
         .case-study p,
         .case-study li {
             color: #c5c5c5;
-            line-height: 1.8;
+            font-size: 15px;
+            line-height: 1.85;
         }
 
-        .case-study .eyebrow {
-            color: #D4AF62;
+        .case-study ul {
+            padding-left: 22px;
+        }
+
+        .case-study li {
+            margin-bottom: 10px;
+        }
+
+        .eyebrow {
+            color: #D4AF62 !important;
+            font-size: 13px !important;
             letter-spacing: 2px;
-            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .intro {
+            font-size: 17px !important;
+            max-width: 900px;
+        }
+
+        .project-tools {
+            color: #D4AF62 !important;
+            font-weight: bold;
+            letter-spacing: 1px;
         }
 
         .dashboard-gallery {
             display: grid;
             grid-template-columns: 1fr;
-            gap: 25px;
-            margin-top: 30px;
+            gap: 35px;
+            margin-top: 28px;
         }
 
         .dashboard-gallery img {
@@ -59,26 +89,87 @@
 
         .dashboard-gallery p {
             color: #D4AF62;
-            font-size: 14px;
-            margin-top: 8px;
-        }
-
-        .project-tools {
-            color: #D4AF62 !important;
             font-weight: bold;
-            margin-top: 25px;
+            margin-top: 10px;
         }
 
-        .back-link {
-            display: inline-block;
+        .table-wrap {
+            width: 100%;
+            overflow-x: auto;
+            margin: 22px 0 30px;
+            border: 1px solid #333;
+            border-radius: 7px;
+        }
+
+        .case-study table {
+            width: 100%;
+            min-width: 580px;
+            border-collapse: collapse;
+            background: #141414;
+        }
+
+        .case-study th {
+            background: #24211a;
             color: #D4AF62;
-            text-decoration: none;
-            margin-top: 35px;
+            text-align: left;
+            font-size: 13px;
+            padding: 15px;
+        }
+
+        .case-study td {
+            color: #d0d0d0;
+            font-size: 13px;
+            padding: 14px 15px;
+            border-top: 1px solid #333;
+        }
+
+        .case-study tr:hover td {
+            background: #1c1c1c;
+        }
+
+        .insight-card {
+            background: #141414;
+            border-left: 3px solid #D4AF62;
+            padding: 20px 22px;
+            margin: 18px 0;
+            border-radius: 4px;
+        }
+
+        .insight-card h3 {
+            color: #D4AF62;
+            margin-top: 0;
+        }
+
+        .recommendation {
+            margin: 20px 0;
+            padding: 20px;
+            background: #141414;
+            border: 1px solid #292929;
+            border-radius: 6px;
+        }
+
+        .recommendation h3 {
+            color: #D4AF62;
+            margin-top: 0;
+        }
+
+        .back-button {
+            margin-top: 45px;
         }
 
         @media (max-width: 700px) {
             .case-study {
                 padding: 45px 7%;
+            }
+
+            .case-study h2 {
+                font-size: 22px;
+                margin-top: 42px;
+            }
+
+            .case-study p,
+            .case-study li {
+                font-size: 14px;
             }
         }
     </style>
@@ -86,98 +177,692 @@
 
 <body>
 
-    <main class="case-study">
+<main class="case-study">
 
-        <p class="eyebrow">FINANCIAL ANALYTICS | PROJECT 02</p>
+    <p class="eyebrow">FINANCIAL ANALYTICS | PROJECT 02</p>
 
-        <h1>FinSight | Financial Analytics </h1>
+    <h1>FinSight | Financial Analytics Dashboard</h1>
 
-        <p>
-            A Power BI financial reporting project designed to
-            investigate why significant revenue growth did not
-            translate into a proportionate increase in profit.
-        </p>
+    <p class="intro">
+        A financial reporting and business intelligence project
+        developed in Power BI to investigate why significant
+        revenue growth did not translate into a corresponding
+        improvement in profitability.
+    </p>
 
-        <h2>Project Overview</h2>
+    <p class="project-tools">
+        POWER BI • POWER QUERY • DAX
+    </p>
 
-        <p>
-            This project analysed approximately 4,500 financial
-            transaction records covering 2024 and 2025. Using
-            Power BI, Power Query and DAX, I developed a
-            three-page financial reporting dashboard to examine
-            revenue performance, profitability and operational
-            expenditure.
-        </p>
 
-        <h2>The Business Problem</h2>
+    <!-- 1. PROJECT OVERVIEW -->
 
-        <p>
-            Revenue increased significantly between 2024 and
-            2025, but profitability weakened. The objective was
-            to investigate the financial patterns behind this
-            performance gap and identify areas requiring
-            management attention.
-        </p>
+    <h2>1. Project Overview</h2>
 
-        <h2>Dashboard Preview</h2>
+    <p>
+        FinSight is a financial analytics project focused on
+        evaluating an organisation's financial performance
+        across the 2024 and 2025 financial periods.
+    </p>
 
-        <div class="dashboard-gallery">
+    <p>
+        Using approximately 4,500 financial transaction records,
+        I developed a three-page interactive Power BI reporting
+        solution covering financial performance, profitability
+        and operational expenditure.
+    </p>
 
-            <div>
-                <img src="finsight-overview.PNG"
-                     alt="FinSight financial overview dashboard">
-                <p>01 — Financial Overview</p>
-            </div>
+    <p>
+        The analysis was designed to help management understand
+        the relationship between revenue growth, cost behaviour
+        and declining profit margins, while identifying areas
+        that require closer financial and operational control.
+    </p>
 
-            <div>
-                <img src="finsight-profitability.PNG"
-                     alt="FinSight profitability analysis dashboard">
-                <p>02 — Profitability Analysis</p>
-            </div>
+    <h3>Project Scope</h3>
 
-            <div>
-                <img src="finsight-operations.PNG"
-                     alt="FinSight operational expenditure dashboard">
-                <p>03 — Operational Analysis</p>
-            </div>
+    <ul>
+        <li>Monthly income statement and financial performance reporting.</li>
+        <li>Comparison of financial performance between 2024 and 2025.</li>
+        <li>Analysis of revenue, cost of sales, gross profit and net profitability.</li>
+        <li>Investigation of operating expenditure patterns.</li>
+        <li>Departmental, branch and cost-centre expenditure analysis.</li>
+        <li>Development of management insights and recommendations.</li>
+    </ul>
+    
+    <!-- 2. DASHBOARD PREVIEW -->
 
+    <h2>Dashboard Preview</h2>
+
+    <div class="dashboard-gallery">
+
+        <div>
+            <img src="finsight-overview.PNG"
+                 alt="FinSight financial overview dashboard">
+            <p>01 — Financial Overview</p>
         </div>
 
-        <h2>Key Findings</h2>
+        <div>
+            <img src="finsight-profitability.PNG"
+                 alt="FinSight profitability analysis dashboard">
+            <p>02 — Profitability Analysis</p>
+        </div>
 
-        <ul>
-            <li>Revenue increased by approximately 52.6%, from ₦1.41 billion in 2024 to ₦2.15 billion in 2025.</li>
-            <li>Cost of sales increased by 61.9%, outpacing revenue growth.</li>
-            <li>Operating expenses increased by 78.0%.</li>
-            <li>Gross profit increased by only 6.4%, from approximately ₦235.97 million to ₦251.09 million.</li>
-            <li>Gross profit margin declined from 16.7% to 11.7%.</li>
-            <li>Net loss before tax worsened from approximately ₦691.10 million to ₦1.38 billion.</li>
-        </ul>
+        <div>
+            <img src="finsight-operations.PNG"
+                 alt="FinSight operational analysis dashboard">
+            <p>03 — Operational Analysis</p>
+        </div>
 
-        <h2>Recommendations</h2>
+    
+    <!-- 3. BUSINESS PROBLEM -->
 
-        <ul>
-            <li>Review procurement costs and the major components of cost of sales.</li>
-            <li>Strengthen controls over fuel, freight and other significant operating expenses.</li>
-            <li>Monitor departmental and branch-level expenditure against budgets.</li>
-            <li>Investigate changes in purchasing prices, operating volumes and external cost factors before attributing increases to specific causes.</li>
-            <li>Introduce regular profitability and expense-performance reviews.</li>
-        </ul>
+    <h2>2. Business Problem and Objectives</h2>
 
-        <h2>Tools and Skills</h2>
+    <h3>The Business Problem</h3>
 
-        <p class="project-tools">
-            POWER BI • POWER QUERY • DAX • DATA MODELLING •
-            FINANCIAL ANALYSIS • DATA VISUALISATION
-        </p>
+    <p>
+        The organisation experienced significant revenue growth
+        between 2024 and 2025. However, the increase in revenue
+        did not produce a proportionate improvement in profit.
+        Instead, cost of sales and operating expenses increased
+        at a faster rate, putting pressure on profitability.
+    </p>
 
+    <p>
+        This created an important management question:
+    </p>
+
+    <div class="insight-card">
+        <h3>Core Business Question</h3>
         <p>
-            <a href="index.html" class="btn">
-                ← Back to Portfolio
-            </a>
+            Revenue increased significantly from 2024 to 2025.
+            Why hasn't profit increased at the same rate?
         </p>
+    </div>
 
-    </main>
+    <h3>Project Objectives</h3>
+
+    <ul>
+        <li>Evaluate the organisation's financial performance over the two-year period.</li>
+        <li>Identify the major cost components contributing to rising expenditure.</li>
+        <li>Measure changes in gross profit and profit margins.</li>
+        <li>Examine expenditure across departments, branches and cost centres.</li>
+        <li>Identify areas where financial controls and operational efficiency could be improved.</li>
+        <li>Present findings in an interactive reporting format to support management decisions.</li>
+    </ul>
+
+
+    <!-- 4. DATA PREPARATION -->
+
+    <h2>3. Data Preparation and Modelling</h2>
+
+    <p>
+        The project involved preparing financial transaction
+        data and organising it into a structured analytical
+        model suitable for reporting and financial analysis.
+    </p>
+
+    <h3>Data Preparation</h3>
+
+    <p>
+        Power Query was used to inspect, clean and transform
+        the transaction data before loading it into Power BI.
+        This included reviewing data types, checking missing
+        lookup values and preparing supporting dimension tables.
+    </p>
+
+    <ul>
+        <li>Reviewed transaction records and financial account classifications.</li>
+        <li>Standardised key fields used to connect transaction records to lookup tables.</li>
+        <li>Investigated missing department and cost-centre identifiers.</li>
+        <li>Introduced Unassigned classifications for records with missing department or cost-centre assignments, rather than silently excluding them.</li>
+        <li>Prepared the data for consistent financial aggregation and reporting.</li>
+    </ul>
+
+    <h3>Data Model</h3>
+
+    <p>
+        A dimensional data model was developed with
+        FactFinancialTransactions as the central fact table,
+        supported by four dimension tables.
+    </p>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Model Component</th>
+                    <th>Purpose</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>FactFinancialTransactions</td>
+                    <td>Stores financial transaction records and amounts.</td>
+                </tr>
+                <tr>
+                    <td>DimAccount</td>
+                    <td>Provides account names, classifications and natural sign multipliers.</td>
+                </tr>
+                <tr>
+                    <td>DimDepartment</td>
+                    <td>Supports departmental financial analysis.</td>
+                </tr>
+                <tr>
+                    <td>DimBranch</td>
+                    <td>Supports geographical and branch-level reporting.</td>
+                </tr>
+                <tr>
+                    <td>DimCostCentre</td>
+                    <td>Supports analysis by functional cost pool.</td>
+                </tr>
+                <tr>
+                    <td>Date Table</td>
+                    <td>Enables monthly, yearly and time-based financial comparisons.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        A dynamic date table and DAX measures were developed
+        to support time-based analysis, financial calculations
+        and interactive reporting.
+    </p>
+
+    <p>
+        Financial amounts were also evaluated using account
+        sign conventions to distinguish income, expenses and
+        other financial movements correctly within the
+        income statement.
+    </p>
+
+
+    <!-- 5. FINANCIAL PERFORMANCE -->
+
+    <h2>4. Financial Performance Analysis</h2>
+
+    <p>
+        The financial performance analysis compared the
+        organisation's results across 2024 and 2025, with
+        particular attention to revenue growth, cost behaviour,
+        gross profit and profitability.
+    </p>
+
+    <h3>2024 vs 2025 Financial Comparison</h3>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Financial Indicator</th>
+                    <th>2024</th>
+                    <th>2025</th>
+                    <th>Movement</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Revenue</td>
+                    <td>₦1.41bn</td>
+                    <td>₦2.15bn</td>
+                    <td>+52.6%</td>
+                </tr>
+                <tr>
+                    <td>Cost of Sales Growth</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>+61.9%</td>
+                </tr>
+                <tr>
+                    <td>Gross Profit</td>
+                    <td>₦235.97m</td>
+                    <td>₦251.09m</td>
+                    <td>+6.4%</td>
+                </tr>
+                <tr>
+                    <td>Gross Profit Margin</td>
+                    <td>16.7%</td>
+                    <td>11.7%</td>
+                    <td>-5.0 percentage points</td>
+                </tr>
+                <tr>
+                    <td>Operating Expense Growth</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td>+78.0%</td>
+                </tr>
+                <tr>
+                    <td>Net Loss Before Tax</td>
+                    <td>₦691.10m</td>
+                    <td>₦1.38bn</td>
+                    <td>Loss worsened</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        While revenue increased by approximately 52.6%,
+        gross profit grew by only 6.4%. This indicates that
+        a much larger proportion of revenue was absorbed
+        by the cost of sales in 2025.
+    </p>
+
+    <p>
+        The decline in gross profit margin from 16.7% to
+        11.7% further demonstrates the deterioration in
+        the organisation's ability to convert revenue into
+        gross profit.
+    </p>
+
+    <p>
+        The increase in operating expenses placed additional
+        pressure on the financial result, contributing to
+        a substantial worsening of the net loss before tax.
+    </p>
+
+
+    <!-- 6. COST OF SALES -->
+
+    <h2>5. Cost of Sales Analysis</h2>
+
+    <p>
+        Cost of sales analysis examined the major direct
+        costs associated with the organisation's products,
+        procurement and distribution activities.
+    </p>
+
+    <h3>Major Cost of Sales Components — 2025</h3>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Cost Component</th>
+                    <th>2025 Expenditure</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Cost of Goods Sold – Finished Goods</td>
+                    <td>₦1,264,000,000</td>
+                </tr>
+                <tr>
+                    <td>Importation and Customs Clearance</td>
+                    <td>₦396,610,000</td>
+                </tr>
+                <tr>
+                    <td>Inbound Freight and Primary Transportation</td>
+                    <td>₦223,370,000</td>
+                </tr>
+                <tr>
+                    <td>Direct Repackaging and Consumables</td>
+                    <td>₦13,590,000</td>
+                </tr>
+                <tr>
+                    <td>Inventory Shrinkage and Damaged Goods</td>
+                    <td>₦3,130,000</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        Finished goods represented the largest listed cost
+        component, followed by importation and customs
+        clearance and inbound freight.
+    </p>
+
+    <p>
+        These findings highlight the importance of reviewing
+        procurement arrangements, supplier pricing,
+        importation processes and transportation costs.
+        However, transaction expenditure alone does not
+        establish whether these increases resulted from
+        higher prices, increased purchase volumes or other
+        operational factors.
+    </p>
+
+
+    <!-- 7. OPERATING EXPENSES -->
+
+    <h2>6. Operating Expense Analysis</h2>
+
+    <p>
+        Operating expenses increased by approximately 78.0%
+        between 2024 and 2025, significantly exceeding
+        revenue growth. This made operating expenditure
+        an important area of investigation.
+    </p>
+
+    <h3>Major Operating Expense Categories — 2025</h3>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Expense Category</th>
+                    <th>2025 Expenditure</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Diesel and Fuel Expense</td>
+                    <td>₦500,970,000</td>
+                </tr>
+                <tr>
+                    <td>Gross Staff Salaries and Wages</td>
+                    <td>₦432,900,000</td>
+                </tr>
+                <tr>
+                    <td>Secondary Outbound Freight and Delivery</td>
+                    <td>₦213,440,000</td>
+                </tr>
+                <tr>
+                    <td>Office and Warehouse Branch Rent</td>
+                    <td>₦111,830,000</td>
+                </tr>
+                <tr>
+                    <td>Advertising and Brand Marketing</td>
+                    <td>₦51,060,000</td>
+                </tr>
+                <tr>
+                    <td>Performance Bonuses and Sales Commissions</td>
+                    <td>₦48,100,000</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h3>Other Operating Expense Areas</h3>
+
+    <ul>
+        <li>Electricity and other utility expenses.</li>
+        <li>Repairs and maintenance.</li>
+        <li>Security expenses.</li>
+        <li>Telecommunications and internet.</li>
+        <li>Office administration and stationery.</li>
+        <li>Insurance expenses.</li>
+        <li>Professional and consultancy fees.</li>
+        <li>Other general administrative expenses.</li>
+    </ul>
+
+    <p>
+        Diesel and fuel, staff salaries and outbound
+        transportation were among the largest listed
+        operating expense categories in 2025.
+        Their scale makes them important priorities
+        for further cost monitoring and operational review.
+    </p>
+
+
+    <!-- 8. DEPARTMENTAL ANALYSIS -->
+
+    <h2>7. Departmental and Operational Efficiency</h2>
+
+    <p>
+        The operational analysis examined expenditure
+        across departments, branches and cost centres
+        to support a more detailed understanding of
+        where financial resources were being consumed.
+    </p>
+
+    <h3>Departmental Analysis</h3>
+
+    <p>
+        Department-level reporting was designed to help
+        management compare expenditure patterns across
+        functional areas, identify major cost contributors
+        and investigate departments requiring closer
+        budgetary control.
+    </p>
+
+    <h3>Branch-Level Analysis</h3>
+
+    <p>
+        Branch analysis provides an additional view of
+        geographical expenditure patterns. It can help
+        management investigate differences in operating
+        costs across locations and identify opportunities
+        to improve resource allocation.
+    </p>
+
+    <h3>Cost-Centre Analysis</h3>
+
+    <p>
+        Cost-centre reporting provides a functional view
+        of expenditure, making it possible to investigate
+        the types of activities and operational functions
+        consuming financial resources.
+    </p>
+
+    <h3>Missing Department and Cost-Centre Assignments</h3>
+
+    <p>
+        Some transaction records contained missing
+        department or cost-centre identifiers. These
+        records were assigned to Unassigned classifications
+        during data preparation so they could remain
+        visible in the financial reporting model.
+    </p>
+
+    <p>
+        This approach helps preserve transaction coverage
+        and makes incomplete organisational coding easier
+        to identify and investigate.
+    </p>
+
+    <p>
+        Departmental expenditure rankings and efficiency
+        conclusions should be interpreted using consistent
+        expense-only calculations and reconciled figures.
+        The analysis does not assume that higher expenditure
+        automatically means lower efficiency.
+    </p>
+
+
+    <!-- 9. KEY INSIGHTS -->
+
+    <h2>8. Key Insights</h2>
+
+    <div class="insight-card">
+        <h3>1. Revenue Growth Did Not Translate into Proportionate Profit Growth</h3>
+        <p>
+            Revenue increased by approximately 52.6%, but
+            gross profit increased by only 6.4%. This
+            demonstrates that the additional revenue
+            generated considerably less incremental gross
+            profit than the previous year's performance.
+        </p>
+    </div>
+
+    <div class="insight-card">
+        <h3>2. Cost of Sales Increased Faster Than Revenue</h3>
+        <p>
+            Cost of sales increased by approximately 61.9%,
+            exceeding revenue growth. This contributed
+            to the reduction in gross profit margin from
+            16.7% to 11.7%.
+        </p>
+    </div>
+
+    <div class="insight-card">
+        <h3>3. Operating Expenses Created Additional Financial Pressure</h3>
+        <p>
+            Operating expenses increased by approximately
+            78.0%, placing additional pressure on the
+            organisation's financial performance.
+        </p>
+    </div>
+
+    <div class="insight-card">
+        <h3>4. Fuel and Logistics Require Management Attention</h3>
+        <p>
+            Diesel and fuel, inbound transportation and
+            outbound delivery represented significant
+            expenditure categories. These areas warrant
+            detailed operational monitoring and cost reviews.
+        </p>
+    </div>
+
+    <div class="insight-card">
+        <h3>5. Profitability Deteriorated Despite Higher Revenue</h3>
+        <p>
+            The net loss before tax worsened from
+            approximately ₦691.10 million in 2024 to
+            ₦1.38 billion in 2025. This indicates that
+            revenue expansion alone was insufficient
+            to improve the overall financial result.
+        </p>
+    </div>
+
+    <div class="insight-card">
+        <h3>6. Better Cost Visibility Is Necessary</h3>
+        <p>
+            Departmental, branch and cost-centre reporting
+            provides management with a more detailed view
+            of expenditure allocation. Improving the
+            completeness of organisational coding can
+            further strengthen accountability and reporting.
+        </p>
+    </div>
+
+
+    <!-- 10. MANAGEMENT RECOMMENDATIONS -->
+
+    <h2>9. Management Recommendations</h2>
+
+    <div class="recommendation">
+        <h3>1. Strengthen Procurement and Supplier Cost Controls</h3>
+        <p>
+            Review supplier pricing, purchasing agreements,
+            importation costs and procurement processes.
+            Introduce regular supplier comparisons and
+            purchasing price variance analysis to identify
+            where acquisition costs are increasing.
+        </p>
+    </div>
+
+    <div class="recommendation">
+        <h3>2. Improve Fuel and Fleet Cost Management</h3>
+        <p>
+            Introduce fuel consumption monitoring by
+            vehicle, branch and operational activity.
+            Compare actual fuel usage against approved
+            budgets and investigate unusual consumption
+            patterns.
+        </p>
+    </div>
+
+    <div class="recommendation">
+        <h3>3. Optimise Transportation and Distribution</h3>
+        <p>
+            Review inbound and outbound logistics
+            arrangements, delivery routes, vehicle
+            utilisation and freight contracts. Evaluate
+            opportunities to improve delivery planning
+            and reduce avoidable transportation costs.
+        </p>
+    </div>
+
+    <div class="recommendation">
+        <h3>4. Introduce Stronger Departmental Budget Controls</h3>
+        <p>
+            Establish departmental expenditure targets
+            and conduct monthly budget-versus-actual
+            reviews. Require explanations for significant
+            spending variances and assign accountability
+            for corrective actions.
+        </p>
+    </div>
+
+    <div class="recommendation">
+        <h3>5. Monitor Gross Profit Margins Alongside Revenue</h3>
+        <p>
+            Management should track gross profit margins,
+            cost of sales and revenue together rather than
+            evaluating business growth through revenue
+            alone. This will help identify situations
+            where increased sales are accompanied by
+            deteriorating profitability.
+        </p>
+    </div>
+
+    <div class="recommendation">
+        <h3>6. Improve Operational and Cost Data Collection</h3>
+        <p>
+            Supplement financial transaction records
+            with purchasing quantities, supplier prices,
+            fuel consumption, freight rates, exchange
+            rates and operating volumes. These additional
+            indicators will help management establish
+            the actual drivers behind cost movements.
+        </p>
+    </div>
+
+    <div class="recommendation">
+        <h3>7. Improve Financial Reporting and Accountability</h3>
+        <p>
+            Maintain complete department and cost-centre
+            coding, conduct regular financial reconciliations
+            and use consistent expense classifications.
+            This will improve reporting accuracy and
+            strengthen management oversight.
+        </p>
+    </div>
+
+
+    <!-- 11. TOOLS AND SKILLS -->
+
+    <h2>10. Project Tools and Skills</h2>
+
+    <h3>Tools Used</h3>
+
+    <p class="project-tools">
+        POWER BI • POWER QUERY • DAX • MICROSOFT EXCEL
+    </p>
+
+    <h3>Technical Skills Demonstrated</h3>
+
+    <ul>
+        <li>Data cleaning and transformation.</li>
+        <li>Dimensional data modelling.</li>
+        <li>DAX measure development.</li>
+        <li>Financial reporting and income statement analysis.</li>
+        <li>Time-based financial analysis.</li>
+        <li>Expense and profitability analysis.</li>
+        <li>Interactive dashboard development.</li>
+        <li>Business intelligence and data visualisation.</li>
+    </ul>
+
+    <h3>Business Skills Demonstrated</h3>
+
+    <ul>
+        <li>Financial performance interpretation.</li>
+        <li>Cost-driver investigation.</li>
+        <li>Operational expenditure analysis.</li>
+        <li>Management reporting.</li>
+        <li>Evidence-based business recommendations.</li>
+    </ul>
+
+    <p>
+        Through this project, I translated financial
+        transaction data into structured reporting,
+        measurable insights and practical recommendations
+        to support better financial and operational
+        decision-making.
+    </p>
+
+
+    <div class="back-button">
+        <a href="index.html" class="btn">
+            ← Back to Portfolio
+        </a>
+    </div>
+
+</main>
 
 </body>
 </html>
